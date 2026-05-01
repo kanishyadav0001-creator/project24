@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Kanish's Personal Info & Colors</h2>
+
+    <p id="tinu_info"></p>
+    <p id="color_index"></p>
+    <p id="all_colors"></p>
+    <p id="removed_color"></p>
+
+    <script>
+        // 1. OBJECT: To store information ABOUT Tinu (using Keys)
+        var tinu = {
+            name: "Kanish",
+            age: 12,
+            school: "Codingal"
+        };
+        
+        document.getElementById("tinu_info").innerHTML = "<b>Student Name:</b> " + tinu.name;
+
+       
+        var favColors = ["Blue", "Pink", "Yellow", "Green"];
+        
+        document.getElementById("color_index").innerHTML = "<b>First Favorite Color:</b> " + favColors[0];
+
+        
+        document.getElementById("all_colors").innerHTML = "<b>Full Color List:</b> " + favColors.join(", ");
+
+      
+        favColors.pop();
+        document.getElementById("removed_color").innerHTML = "<b>List after removing last color:</b> " + favColors.join(", ");
+    </script>
+
+</body>
+</html>
